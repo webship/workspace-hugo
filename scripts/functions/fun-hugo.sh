@@ -94,7 +94,7 @@ function hugo_cli() {
 
 # The release of the generator in the web image.
 function hugo_version() {
-  ddev exec "hugo version" 2>/dev/null | tr -d '\r' | awk '{print $2}' | sed 's/+.*//' ;
+  ddev exec "hugo version" 2>/dev/null | tr -d '\r' | awk '{print $2}' | sed 's/[-+].*//' ;
 }
 
 # The theme at the commit this plugin pins, in the site's themes/ (a site of its own keeps its theme).
