@@ -1,0 +1,115 @@
+{
+  "name": "@webship.co/workspace-hugo",
+  "version": "1.0.13",
+  "description": "Hugo for Webship Workspace: the builder (`cmd-hugo-project.sh`, a site made with the static site generator and the theme of its quick start, in a container, built and served at the project's address), its tool (`cmd-tools-hugo-cli.sh`), the step pack's test site as sample content, the step pack in the testing setup, and its AI agents, skills, commands and prompts.",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "license": "ISC",
+  "engines": {
+    "node": ">=24"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/webship/workspace-hugo.git"
+  },
+  "files": [
+    "README.md",
+    "ai",
+    "commands",
+    "dist/src",
+    "docs",
+    "features",
+    "sample",
+    "scripts",
+    "testing"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "lint": "tsc -p tsconfig.json --noEmit"
+  },
+  "workspacePlugin": {
+    "name": "hugo",
+    "label": "Hugo",
+    "needs": [
+      [
+        "dev",
+        "test",
+        "sandboxes",
+        "demos"
+      ],
+      "ai-agents",
+      "ai-skills",
+      "ai-commands",
+      "ai-prompts"
+    ],
+    "commands": {
+      "types": [
+        "sites"
+      ],
+      "workspaces": [
+        "dev",
+        "test",
+        "sandboxes",
+        "demos"
+      ],
+      "files": [
+        "commands/cmd-hugo-project.sh",
+        "commands/cmd-tools-hugo-cli.sh"
+      ]
+    },
+    "scripts": {
+      "functions": [
+        "scripts/functions/fun-hugo.sh"
+      ],
+      "args": [
+        "scripts/args/arg-hugo.sh",
+        "scripts/args/arg-hugo-cli.sh"
+      ],
+      "machine": [
+        "testing/site.feature",
+        "sample/hugo.toml",
+        "sample/content/about.md",
+        "sample/content/about.fr.md",
+        "sample/content/posts/first-post.md",
+        "sample/content/posts/first-post.fr.md",
+        "sample/content/posts/second-post.md",
+        "sample/content/posts/third-post.md",
+        "sample/content/posts/fourth-post.md",
+        "sample/content/posts/fifth-post.md",
+        "sample/content/posts/draft-post.md",
+        "sample/content/posts/future-post.md",
+        "sample/content/posts/shortcodes.md",
+        "sample/static/images/sample.png"
+      ]
+    },
+    "ai": {
+      "agents": [
+        "ai/agents/hugo-site-builder.md",
+        "ai/agents/hugo-tester.md"
+      ],
+      "skills": [
+        "ai/skills/hugo-scenarios"
+      ],
+      "commands": [
+        "ai/commands/hugo-test.md"
+      ],
+      "prompts": [
+        "ai/prompts/hugo-build-and-test.md"
+      ]
+    },
+    "features": [
+      "features/hugo.feature"
+    ],
+    "summary": "A builder for Hugo sites (static site generator), built and served in a container, with the step pack"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@webship.co/workspace-plugin-api": "^1.0.7",
+    "typescript": "^5.9.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
