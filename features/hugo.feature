@@ -1,14 +1,17 @@
 Feature: The Hugo plugin on the dashboard
   Once the plugin is activated and installed, the sites folders offer the Hugo builder, each
-  AI folder lists the items of its kind the plugin ships, and the Plugins page lists the plugin
-  with its steps.
+  AI folder lists the items of its kind the plugin ships, and Settings lists the plugin with its own
+  page.
 
-  # The Plugins page names each plugin; the package is on the plugin's own page (the row shows it on hover only).
-  Scenario: The plugin is listed on the Plugins page, and its own page names its package
-    Given I am on "/settings/plugins"
+  # Settings lists every plugin that was added (/settings/plugins is the catalogue); the package and what the plugin
+  # ships are on its own page.
+  Scenario: Settings lists the plugin, and its own page names its package and what it ships
+    Given I am on "/settings"
      Then I should see "Hugo"
      When I go to "/settings/plugin/hugo"
      Then I should see "@webship.co/workspace-hugo"
+      And I should see "cmd-hugo-project.sh"
+      And I should see "hugo-site-builder"
 
   Scenario: A sites folder offers the Hugo builder
     Given I am on "/dev"
