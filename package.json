@@ -21,7 +21,8 @@
     "features",
     "sample",
     "scripts",
-    "testing"
+    "testing",
+    "CHANGELOG.md"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
