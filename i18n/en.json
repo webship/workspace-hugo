@@ -1,0 +1,12 @@
+[
+  "--install --sample-content` from a sites folder (dev, test, sandboxes, demos),",
+  ".ddev.site and served there by the container's web server, a missing page answered with the site's 404 page. It is static: there is no database and there are no accounts.",
+  "\"` runs the generator in the site's folder (version, list drafts …).",
+  "` says what the site is; `--build` builds it again after a change, `--sample-content` adds the sample content and builds, `--run \"",
+  "` sets up webship-js with the Hugo step pack; `--run` runs the suite against the build.",
+  "`bash cmd-hugo-project.sh",
+  "`bash cmd-tools-hugo-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "built for https://",
+  "in a container like every other project: the generator 0.171.2 (extended, its download checked) in the web image, the site in"
+]
