@@ -1,0 +1,14 @@
+{
+  "--install --sample-content` from a sites folder (dev, test, sandboxes, demos),": "--install --sample-content` من مجلد مواقع (dev, test, sandboxes, demos)،",
+  ".ddev.site and served there by the container's web server, a missing page answered with the site's 404 page. It is static: there is no database and there are no accounts.": ".ddev.site ويُقدَّم هناك عبر خادم الويب في الحاوية، وتُجاب الصفحة المفقودة بصفحة 404 الخاصة بالموقع. إنه ثابت: لا قاعدة بيانات ولا حسابات.",
+  "\"` runs the generator in the site's folder (version, list drafts …).": "\"` يشغّل المولّد في مجلد الموقع (version، list drafts …).",
+  "` says what the site is; `--build` builds it again after a change, `--sample-content` adds the sample content and builds, `--run \"": "` يخبر بماهية الموقع؛ `--build` يبنيه من جديد بعد تغيير، و`--sample-content` يضيف المحتوى النموذجي ويبني، و`--run \"",
+  "` sets up webship-js with the Hugo step pack; `--run` runs the suite against the build.": "` يُعدّ webship-js مع حزمة خطوات Hugo؛ و`--run` يشغّل مجموعة الاختبارات على البناء.",
+  "`bash cmd-hugo-project.sh": "`bash cmd-hugo-project.sh",
+  "`bash cmd-tools-hugo-cli.sh": "`bash cmd-tools-hugo-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "built for https://": "مبني لـ https://",
+  "in a container like every other project: the generator 0.171.2 (extended, its download checked) in the web image, the site in": "في حاوية مثل كل مشروع آخر: المولّد 0.171.2 (extended، مع التحقق من تنزيله) في صورة الويب، والموقع في",
+  "Hugo": "Hugo",
+  "A builder for Hugo sites (static site generator), built and served in a container, with the step pack": "منشئ لمواقع Hugo (مولّد مواقع ثابتة)، يُبنى ويُقدَّم في حاوية، مع حزمة الخطوات"
+}
