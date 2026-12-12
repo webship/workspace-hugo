@@ -117,6 +117,10 @@ npm run lint
 npm test        # the manifest, the commands, the AI items, the functions against a scaffolded project
 ```
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 ISC (see `LICENSE`). Hugo itself is Apache-2.0 and the theme Ananke MIT: the plugin downloads them and carries neither.
