@@ -1,5 +1,9 @@
 # @webship.co/workspace-hugo
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-hugo) · [GitHub](https://github.com/webship/workspace-hugo) · [Issues](https://github.com/webship/workspace-hugo/issues) · [Changelog](https://github.com/webship/workspace-hugo/blob/1.0.x/CHANGELOG.md) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/hugo) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Hugo, the static site generator, for the [Webship Workspace](https://github.com/webship/workspace), container-based
 (DDEV by default). The plugin brings:
 
@@ -11,7 +15,7 @@ Hugo, the static site generator, for the [Webship Workspace](https://github.com/
   testing setup, with a first feature for a site;
 - **AI items** in their folders: two agents, a skill, a command and a prompt.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
@@ -19,6 +23,8 @@ bash core/scripts/plugins.sh --require @webship.co/workspace-hugo   # npm instal
 bash core/scripts/plugins.sh --activate hugo --with-needs           # plugins.hugo in settings.yml
 bash core/scripts/plugins.sh --install hugo                         # commands, functions, args, sample content, AI items
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require hugo --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same steps are buttons on the dashboard's **Settings → Plugins** page. The plugin has nothing to configure.
 `--install` is idempotent. `--uninstall` removes what it placed; an AI item you edited stays.
@@ -57,6 +63,10 @@ GitHub.
 | `docs/plugin-items-pattern.md` | How a plugin carries its own commands and AI items, and how to prove it |
 
 The `workspacePlugin` block in `package.json` is the manifest the installer reads.
+
+## Users and roles
+
+None: the sites this covers have no sign-in, so no account is needed.
 
 ## The commands
 
